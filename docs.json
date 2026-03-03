@@ -1,0 +1,77 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Findex",
+  "theme": "aspen",
+  "colors": {
+    "primary": "#ff6b35",
+    "light": "#ff8c61",
+    "dark": "#d94f1e"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/mdgaziur/findex"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/mdgaziur/findex"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guides/configuration",
+              "guides/customization",
+              "guides/keyboard-shortcuts",
+              "guides/wayland"
+            ]
+          },
+          {
+            "group": "Plugins",
+            "pages": [
+              "plugins/overview",
+              "plugins/using-plugins",
+              "plugins/available-plugins",
+              "plugins/developing-plugins"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "troubleshooting",
+              "faq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Plugin API",
+            "pages": [
+              "api/plugin-basics",
+              "api/fresult",
+              "api/plugin-macros",
+              "api/configuration"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
